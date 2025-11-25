@@ -1,0 +1,14 @@
+C:\Users\fragg\source\repos\OOP task 3 (Second)\obj\Debug\net9.0\OOP task 3 (Second).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fragg\source\repos\OOP task 3 (Second)\obj\Debug\net9.0\OOP task 3 (Second).AssemblyInfoInputs.cache
+C:\Users\fragg\source\repos\OOP task 3 (Second)\obj\Debug\net9.0\OOP task 3 (Second).AssemblyInfo.cs
+C:\Users\fragg\source\repos\OOP task 3 (Second)\obj\Debug\net9.0\OOP task 3 (Second).csproj.CoreCompileInputs.cache
+C:\Users\fragg\source\repos\OOP task 3 (Second)\bin\Debug\net9.0\OOP task 3 (Second).exe
+C:\Users\fragg\source\repos\OOP task 3 (Second)\bin\Debug\net9.0\OOP task 3 (Second).deps.json
+C:\Users\fragg\source\repos\OOP task 3 (Second)\bin\Debug\net9.0\OOP task 3 (Second).runtimeconfig.json
+C:\Users\fragg\source\repos\OOP task 3 (Second)\bin\Debug\net9.0\OOP task 3 (Second).dll
+C:\Users\fragg\source\repos\OOP task 3 (Second)\bin\Debug\net9.0\OOP task 3 (Second).pdb
+C:\Users\fragg\source\repos\OOP task 3 (Second)\obj\Debug\net9.0\OOP task 3 (Second).dll
+C:\Users\fragg\source\repos\OOP task 3 (Second)\obj\Debug\net9.0\refint\OOP task 3 (Second).dll
+C:\Users\fragg\source\repos\OOP task 3 (Second)\obj\Debug\net9.0\OOP task 3 (Second).pdb
+C:\Users\fragg\source\repos\OOP task 3 (Second)\obj\Debug\net9.0\OOP task 3 (Second).genruntimeconfig.cache
+C:\Users\fragg\source\repos\OOP task 3 (Second)\obj\Debug\net9.0\ref\OOP task 3 (Second).dll

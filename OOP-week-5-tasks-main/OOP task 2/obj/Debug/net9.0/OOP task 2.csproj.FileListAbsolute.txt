@@ -1,0 +1,14 @@
+C:\Users\Lenovo\Downloads\OOP-week-5-tasks-main\OOP-week-5-tasks-main\OOP task 2\bin\Debug\net9.0\OOP task 2.exe
+C:\Users\Lenovo\Downloads\OOP-week-5-tasks-main\OOP-week-5-tasks-main\OOP task 2\bin\Debug\net9.0\OOP task 2.deps.json
+C:\Users\Lenovo\Downloads\OOP-week-5-tasks-main\OOP-week-5-tasks-main\OOP task 2\bin\Debug\net9.0\OOP task 2.runtimeconfig.json
+C:\Users\Lenovo\Downloads\OOP-week-5-tasks-main\OOP-week-5-tasks-main\OOP task 2\bin\Debug\net9.0\OOP task 2.dll
+C:\Users\Lenovo\Downloads\OOP-week-5-tasks-main\OOP-week-5-tasks-main\OOP task 2\bin\Debug\net9.0\OOP task 2.pdb
+C:\Users\Lenovo\Downloads\OOP-week-5-tasks-main\OOP-week-5-tasks-main\OOP task 2\obj\Debug\net9.0\OOP task 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Downloads\OOP-week-5-tasks-main\OOP-week-5-tasks-main\OOP task 2\obj\Debug\net9.0\OOP task 2.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Downloads\OOP-week-5-tasks-main\OOP-week-5-tasks-main\OOP task 2\obj\Debug\net9.0\OOP task 2.AssemblyInfo.cs
+C:\Users\Lenovo\Downloads\OOP-week-5-tasks-main\OOP-week-5-tasks-main\OOP task 2\obj\Debug\net9.0\OOP task 2.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Downloads\OOP-week-5-tasks-main\OOP-week-5-tasks-main\OOP task 2\obj\Debug\net9.0\OOP task 2.dll
+C:\Users\Lenovo\Downloads\OOP-week-5-tasks-main\OOP-week-5-tasks-main\OOP task 2\obj\Debug\net9.0\refint\OOP task 2.dll
+C:\Users\Lenovo\Downloads\OOP-week-5-tasks-main\OOP-week-5-tasks-main\OOP task 2\obj\Debug\net9.0\OOP task 2.pdb
+C:\Users\Lenovo\Downloads\OOP-week-5-tasks-main\OOP-week-5-tasks-main\OOP task 2\obj\Debug\net9.0\OOP task 2.genruntimeconfig.cache
+C:\Users\Lenovo\Downloads\OOP-week-5-tasks-main\OOP-week-5-tasks-main\OOP task 2\obj\Debug\net9.0\ref\OOP task 2.dll
