@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="../Discount/Discount.csproj" />
+  <Project Path="../FinalPrice/FinalPrice.csproj" />
+  <Project Path="../LINQ/LINQ.csproj" />
+  <Project Path="../LINQII/LINQII.csproj" />
+  <Project Path="../LINQIIII/LINQIIII.csproj" />
+  <Project Path="../processNumber/processNumber.csproj" />
+  <Project Path="rectangle.csproj" />
+</Solution>

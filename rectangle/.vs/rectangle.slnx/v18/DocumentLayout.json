@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C# Projects\\Week 6 Workshop\\rectangle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1B402B-B624-4CA7-BEE8-264D06C09A75}|..\\LINQIIII\\LINQIIII.csproj|d:\\c# projects\\week 6 workshop\\linqiiii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{257C1EDB-FA48-44A6-A6A0-1CEC047C90A6}|..\\LINQII\\LINQII.csproj|d:\\c# projects\\week 6 workshop\\linqii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DAD88B0-E281-44DA-8BDC-60264CF037CE}|..\\LINQ\\LINQ.csproj|d:\\c# projects\\week 6 workshop\\linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13A07C14-F6B5-40E5-9BB9-5D3F51F06C5C}|..\\processNumber\\processNumber.csproj|d:\\c# projects\\week 6 workshop\\processnumber\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498603AA-A7B8-43AE-BBAF-DE467D46BD40}|..\\FinalPrice\\FinalPrice.csproj|d:\\c# projects\\week 6 workshop\\finalprice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{325C81B5-F116-46E4-B0CF-85188E0A542D}|..\\Discount\\Discount.csproj|d:\\c# projects\\week 6 workshop\\discount\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E686D7D-9951-4B93-BCAC-644FAC623610}|rectangle.csproj|d:\\c# projects\\week 6 workshop\\rectangle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E686D7D-9951-4B93-BCAC-644FAC623610}|rectangle.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C# Projects\\Week 6 Workshop\\LINQIIII\\Program.cs",
+              "RelativeDocumentMoniker": "..\\LINQIIII\\Program.cs",
+              "ToolTip": "D:\\C# Projects\\Week 6 Workshop\\LINQIIII\\Program.cs",
+              "RelativeToolTip": "..\\LINQIIII\\Program.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAwwDwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:59:28.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C# Projects\\Week 6 Workshop\\LINQII\\Program.cs",
+              "RelativeDocumentMoniker": "..\\LINQII\\Program.cs",
+              "ToolTip": "D:\\C# Projects\\Week 6 Workshop\\LINQII\\Program.cs",
+              "RelativeToolTip": "..\\LINQII\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:55:36.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C# Projects\\Week 6 Workshop\\LINQ\\Program.cs",
+              "RelativeDocumentMoniker": "..\\LINQ\\Program.cs",
+              "ToolTip": "D:\\C# Projects\\Week 6 Workshop\\LINQ\\Program.cs",
+              "RelativeToolTip": "..\\LINQ\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswCUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:53:43.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C# Projects\\Week 6 Workshop\\processNumber\\Program.cs",
+              "RelativeDocumentMoniker": "..\\processNumber\\Program.cs",
+              "ToolTip": "D:\\C# Projects\\Week 6 Workshop\\processNumber\\Program.cs",
+              "RelativeToolTip": "..\\processNumber\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:51:46.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C# Projects\\Week 6 Workshop\\FinalPrice\\Program.cs",
+              "RelativeDocumentMoniker": "..\\FinalPrice\\Program.cs",
+              "ToolTip": "D:\\C# Projects\\Week 6 Workshop\\FinalPrice\\Program.cs",
+              "RelativeToolTip": "..\\FinalPrice\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:49:49.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C# Projects\\Week 6 Workshop\\Discount\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Discount\\Program.cs",
+              "ToolTip": "D:\\C# Projects\\Week 6 Workshop\\Discount\\Program.cs",
+              "RelativeToolTip": "..\\Discount\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAUwBsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:48:38.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C# Projects\\Week 6 Workshop\\rectangle\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\C# Projects\\Week 6 Workshop\\rectangle\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:41:42.021Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
